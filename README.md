@@ -1,5 +1,3 @@
-Donner moi un fichier README.md de ce lab (lab17) en respectant l'architecture de celui de lab16 ci-dessous:
-
 # 🗄️ LAB-16 | SQLite-CRUD-EtudiantApp
 Une application Android démontrant la persistance locale des données avec **SQLite** via une interface CRUD complète pour gérer une liste d'étudiants.
 ---
